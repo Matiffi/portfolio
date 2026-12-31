@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09080b">
+<title>Для Яси ♡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09080b;color:#fff6e9;text-align:center;font-family:Arial,sans-serif}
+main{position:relative;isolation:isolate;overflow:hidden;display:grid;place-content:center;justify-items:center;min-height:100svh;background:radial-gradient(ellipse 360px 340px at 50% 57%,#42243288,transparent)}
+canvas{position:absolute;inset:0;pointer-events:none;z-index:-1}
+section{width:min(100vw,55svh,490px);font-size:min(1vw,.55svh,4.9px);position:relative}
+header{height:56em;position:relative}
+article{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;transition:.45s}
+small{font:bold 2.75em Arial;text-transform:uppercase;letter-spacing:.28em;color:#ffc1d2}
+h1,h2{font:normal 13em/.98 Georgia,serif;letter-spacing:-.05em;margin:.23em 0}
+i{color:#ffb7cb}
+h1 i{display:block;font-size:1.51em}
+p{font:4.25em/1.42 Arial;margin:.3em auto;color:#f3dadf}
+article+article,.open article:first-child{opacity:0;transform:translateY(-6em);visibility:hidden}
+.open article+article{opacity:1;transform:none;visibility:visible;transition-delay:.45s}
+svg{width:100%;display:block;overflow:visible;touch-action:none;cursor:pointer}
+button{touch-action:none;background:#ffc1d4;border:none;border-radius:40px;color:#28111a;font:bold max(15px,4em) Arial;padding:1em 1.7em;cursor:pointer;box-shadow:0 0 34px #ff89b41f}
+.open button{background:transparent;color:#ffc1d4;box-shadow:none}
+footer{height:17em;display:grid;place-items:end center}
+#cat,#bow,#lid,#gift{transition:transform .85s cubic-bezier(.25,1.5,.4,1),opacity .5s;transform-box:fill-box;transform-origin:center}
+.open #cat{transform:translateY(-35px)}
+.open #lid{transform:translate(120px,-130px) rotate(50deg);opacity:0}
+.open #bow{transform:translateY(60px) scale(.05);opacity:0}
+.open #gift{transform:translateY(23px)}
+.open .paws{opacity:0} .open ellipse.ground{transform:translateY(23px)} #eyes{transform-origin:139px 148px;animation:blink 4s infinite}
+#tail{transform-origin:282px 194px;animation:wag 2s infinite alternate ease-in-out}
+#heart{opacity:0;transition:opacity .5s .55s;animation:bob 2s infinite alternate}
+.open #heart{opacity:1}
+#bow path:first-child{animation:bob 1.5s infinite alternate}
+use{animation:glow 1.7s infinite alternate;filter:drop-shadow(0 0 6px #ffbf86)}
+use:nth-child(odd){animation-delay:-1.4s}
+@keyframes glow{to{opacity:.35}}
+@keyframes bob{to{transform:translateY(-4px)}}
+@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.05)}}
+@keyframes wag{to{transform:rotate(-18deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main>
+<canvas></canvas>
+<section>
+<header aria-live="polite">
+<article><small>✦　 Новогодняя почта　 ✦</small><h1><i>Яся,</i>это тебе!</h1></article>
+<article><h2>С Новым<br>годом, <i>Яся!</i></h2><p>Пусть в этом году у тебя будет<br>столько поводов для радости,<br>сколько снежинок за окном ♡</p></article>
+</header>
+<svg viewBox="0 0 400 360" role="img" aria-label="Пушин выглядывает из розового подарка с бантом">
+<defs>
+<path id="star" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14" fill="#ffdfa0"/>
+<pattern id="paper" width="46" height="40" patternUnits="userSpaceOnUse"><rect width="46" height="40" fill="#ef93af"/><path fill="#ffd8db" d="M12 4l2 6 5 2-5 2-2 6-2-6-5-2 5-2Z"/><circle cx="34" cy="32" r="3" fill="#ffe1df"/></pattern>
+<linearGradient id="r"><stop stop-color="#fff2c6"/><stop offset="1" stop-color="#ffc987"/></linearGradient>
+</defs>
+<use href="#star" x="54" y="90"/><use href="#star" x="335" y="47"/><use href="#star" x="363" y="249"/><use href="#star" x="38" y="279"/>
+<ellipse class="ground" cx="200" cy="329" rx="134" ry="10" fill="#020104"/>
+<g stroke="#40291f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<g id="cat" fill="#bbaca1">
+<g id="tail"><path d="M272 187Q327 195 337 161C344 144 362 155 354 173Q338 216 271 205Z"/><path stroke="#75645a" stroke-width="10" d="M307 191l2 11m20-19 6 9m7-26 9 4"/></g>
+<path d="M109 252Q64 232 84 155Q90 123 105 101Q109 95 115 101L129 115H155L171 98Q177 92 182 101L193 118C256 99 307 136 306 194Q307 232 276 252L272 258Q266 263 262 255H231Q226 265 220 255H168Q163 265 158 255H119Q113 264 109 252Z"/>
+<path fill="#74645b" stroke="none" d="M128 118q4 13 8 0m2 0q4 16 8 0m2 0q4 13 8 0M224 116q0 26 17 19 6-4 5-16zM256 122q-1 21 14 18l5-7z"/>
+<g fill="#40291f" stroke="none" id="eyes"><circle cx="115" cy="148" r="5.6"/><circle cx="164" cy="148" r="5.6"/></g>
+<path fill="none" stroke-width="4" d="M140 146v4q-2 6-7 3m7-3q2 6 7 3M96 141l-23-4m22 13-23 1m111-10 17-6m-16 15 19-1"/>
+<g fill="#ef989f" stroke="none"><ellipse cx="111" cy="161" rx="8" ry="4"/><ellipse cx="170" cy="161" rx="8" ry="4"/></g>
+<path id="heart" transform="translate(36 22) scale(.75)" fill="#ff849f" d="M143 83C81 48 127 24 143 49C158 24 203 48 143 83Z"/>
+</g>
+<g id="lid"><g transform="translate(8 14) rotate(12 202 79)">
+<rect x="82" y="50" width="239" height="40" rx="8" fill="url(#paper)"/>
+<path fill="url(#r)" d="M181 50h40v40h-40z"/>
+</g>
+</g><g id="gift">
+<rect x="89" y="202" width="222" height="116" rx="10" fill="url(#paper)"/>
+<path fill="url(#r)" d="M181 202h38v116h-38z"/>
+<path fill="#bbaca1" class="paws" d="M119 201q1-24 24-15 13 6 4 24-14 16-28-1zM249 201q1-24 24-15 13 6 4 24-14 16-28-1z"/>
+<g id="bow" fill="url(#r)">
+<path d="M194 253l-44 41 25-1 7 15 19-47 20 47 7-15 24 1-44-41Z"/>
+<path d="M199 249C116 169 114 302 199 258C282 302 284 169 199 249Z"/>
+<path d="M167 247l23 7m43-7-23 7" stroke-width="3"/>
+<rect x="186" y="239" width="28" height="28" rx="10"/>
+</g></g></g>
+</svg>
+<footer><button>Потяни за бантик　♡</button></footer>
+</section>
+</main>
+<script>
+const main=document.querySelector('main'),button=document.querySelector('button'),picture=document.querySelector('svg');
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let w,h,burst=[],start=0;
+const snow=Array.from({length:140},()=>[Math.random(),Math.random(),Math.random()*1.6+.35]);
+function resize(){
+ w=canvas.width=main.clientWidth;h=canvas.height=main.clientHeight;
+ if(reduced.matches)paint(0);
+}
+function paint(t){
+ ctx.clearRect(0,0,w,h);
+ for(const [x,y,r] of snow){
+ ctx.fillStyle='rgba(255,239,222,'+r*.34+')';
+ ctx.beginPath();ctx.arc(w*x+9*Math.sin(y*60+t*.001),(h*y+t*.014*r)%h,r,0,7);ctx.fill();
+ }
+ const age=(t-start)/1000;
+ if(age<2)for(const [dx,dy,color] of burst){
+ ctx.save();ctx.translate(w/2+dx*age,h*.67+dy*age+360*age*age);ctx.rotate(age*dx*.03);
+ ctx.fillStyle=color;ctx.fillRect(-3,-6,6,12);ctx.restore();
+ }
+ if(!reduced.matches)requestAnimationFrame(paint);
+}
+resize();addEventListener('resize',resize);
+if(!reduced.matches)requestAnimationFrame(paint);
+function toggle(){
+ const open=main.classList.toggle('open');
+ button.textContent=open?'↻　Ещё раз':'Потяни за бантик　♡';
+ start=performance.now();
+ burst=open?Array.from({length:84},(_,i)=>[(Math.random()-.5)*650,-350-Math.random()*600,['#ffacc8','#fff1db','#ffc96e'][i%3]]):[];
+}
+button.onclick=toggle;
+for(const el of [picture,button]){
+ let y;
+ el.onpointerdown=e=>{y=e.clientY;el.setPointerCapture(e.pointerId)};
+ el.onpointerup=e=>{if(el===picture||Math.abs(y-e.clientY)>20){toggle();if(el===button){button.onclick=null;setTimeout(()=>button.onclick=toggle,350)}}};
+}
+</script>
+</html>
+
+
